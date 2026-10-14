@@ -2,7 +2,7 @@
 F1 Race Strategy Simulator (interactive)
 
 Install:  pip install streamlit plotly pandas numpy fastf1
-Run:      streamlit run f1_strategy_app.py
+Run:      streamlit run strategy_sim.py
 """
 import os
 
